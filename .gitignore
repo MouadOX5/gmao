@@ -1,0 +1,29 @@
+@"
+# Secrets & local env
+.env
+.env.*
+!.env.example
+**/src/main/resources/application-local.properties
+**/src/main/resources/application-secret.properties
+
+# Java / Maven / Gradle / IDE
+target/
+build/
+.gradle/
+.idea/
+*.iml
+*.class
+
+# JS / React / Vite / Expo
+node_modules/
+dist/
+.expo/
+.next/
+coverage/
+*.tsbuildinfo
+
+# OS & logs
+*.log
+.DS_Store
+Thumbs.db
+"@ | Set-Content -Path .gitignore -Encoding UTF8
