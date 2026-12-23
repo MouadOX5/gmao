@@ -32,7 +32,13 @@ public class SecurityConfig {
                 "/api/sites/**",
 
                 "/api/ateliers",
-                "/api/ateliers/**"
+                "/api/ateliers/**",
+
+                "/api/types-machines",
+                "/api/types-machines/**",
+
+                "/api/equipements",
+                "/api/equipements/**"
         };
 
         http
