@@ -9,6 +9,7 @@ import ma.gmao.enums.EtatEquipement;
 
 import java.time.LocalDateTime;
 import java.time.ZoneOffset;
+import java.util.Objects;
 import java.util.UUID;
 
 @Entity
@@ -102,5 +103,13 @@ public class Equipement {
     public void preUpdate() {
 
         updatedAt = LocalDateTime.now(ZoneOffset.UTC);
+    }
+
+    public void changerEtat(EtatEquipement nouvelEtat) {
+
+        this.etat = Objects.requireNonNull(
+                nouvelEtat,
+                "Le nouvel état est obligatoire"
+        );
     }
 }
